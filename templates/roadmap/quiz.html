@@ -1,0 +1,190 @@
+{% extends "base.html" %}
+{% block title %}Quiz | {{ skill }} - {{ level|capitalize }}{% endblock %}
+
+{% block content %}
+<h1 class="gradient-text">🧠 {{ skill }} - {{ level|capitalize }} Level Quiz</h1>
+<p>Answer all questions. After submission, correct and wrong answers will be highlighted.</p>
+
+<form method="POST" class="quiz-form">
+
+  {% for q in questions %}
+    {% set q_index = loop.index0 %}
+    {% set qname = 'question_' ~ q_index %}
+
+    <div class="quiz-question">
+      <h3>Q{{ loop.index }}. {{ q.question }}</h3>
+
+      {% for opt in q.options %}
+        {% set user_choice = user_answers.get(q_index) %}
+        {% set is_user_choice = (user_choice == opt) %}
+        {% set is_correct = (q.answer == opt) %}
+
+        <label
+          class="
+            {% if result %}
+              {% if is_correct %} correct
+              {% elif is_user_choice and not is_correct %} wrong
+              {% endif %}
+            {% endif %}
+          "
+        >
+          <input type="radio" name="{{ qname }}" value="{{ opt }}" required
+                 {% if user_choice == opt %}checked{% endif %}>
+          {{ opt }}
+        </label><br>
+      {% endfor %}
+    </div>
+  {% endfor %}
+
+  {% if not result %}
+    <div class="quiz-actions">
+      <button type="submit" class="btn-primary">Submit Answers</button>
+      <a href="{{ url_for('roadmap', skill=skill, level=level) }}" class="btn-secondary">
+        ⬅ Back to {{ level|capitalize }}
+      </a>
+    </div>
+  {% endif %}
+
+</form>
+
+{% if result %}
+  <div class="quiz-result">
+
+    {% if mastered %}
+      <!-- ✅ MASTERED -->
+      <h2 class="gradient-text">🎉 Congratulations {{ session['username'] }}!</h2>
+      <p>You scored <strong>{{ score }}/{{ total }}</strong>.</p>
+      <p>You have mastered <strong>{{ skill }}</strong>! 🚀🔥</p>
+
+    {% elif score >= 3 %}
+      {% if level == "advanced" %}
+        <!-- ✅ PASSED ADVANCED BUT NOT MASTERED -->
+        <h2>✅ Great job, {{ session['username'] }}!</h2>
+        <p>You scored <strong>{{ score }}/{{ total }}</strong>.</p>
+        <p>You completed the Advanced quiz. Practice more to fully master it!</p>
+      {% else %}
+        <!-- ✅ PASSED BEGINNER OR INTERMEDIATE -->
+        <h2>✅ Great work, {{ session['username'] }}!</h2>
+        <p>You scored <strong>{{ score }}/{{ total }}</strong>.</p>
+        <p>🎯 You passed! Proceed to next level.</p>
+      {% endif %}
+
+    {% else %}
+      {% if level == "advanced" %}
+        <!-- ❌ FAILED ADVANCED -->
+        <h2>⚠️ Keep Practicing!</h2>
+        <p>You scored <strong>{{ score }}/{{ total }}</strong>.</p>
+        <p>You can retry to improve your score.</p>
+      {% else %}
+        <!-- ❌ FAILED OTHER LEVELS -->
+        <h2>⚠️ Keep Practicing!</h2>
+        <p>You scored <strong>{{ score }}/{{ total }}</strong>.</p>
+        <p>You can still move ahead, but retaking the quiz is recommended.</p>
+      {% endif %}
+    {% endif %}
+
+    <div class="result-actions">
+
+      <!-- ✅ RETAKE BUTTON ALWAYS -->
+      <a href="{{ url_for('quiz', skill=skill, level=level) }}" class="btn-secondary">
+        🔁 Retake Quiz
+      </a>
+
+      {% if mastered %}
+        <!-- ✅ MASTERED → ONLY DASHBOARD -->
+        <a href="{{ url_for('dashboard') }}" class="btn-primary next-btn">
+          🏆 Back to Dashboard
+        </a>
+
+      {% elif level == "advanced" %}
+        <!-- ✅ FINAL LEVEL (NO NEXT LEVEL BUTTON) -->
+        <a href="{{ url_for('dashboard') }}" class="btn-primary next-btn">
+          🏁 Back to Dashboard
+        </a>
+
+      {% elif next_stage != "complete" %}
+        <!-- ✅ NEXT LEVEL BUTTON (Beginner → Intermediate → Advanced) -->
+        <a href="{{ url_for('roadmap', skill=skill, level=next_stage) }}" class="btn-primary next-btn">
+          ➡ Go to {{ next_stage|capitalize }} Level
+        </a>
+      {% endif %}
+
+    </div>
+  </div>
+{% endif %}
+
+<style>
+.quiz-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 850px;
+  width: 95%;
+  margin: 30px auto;
+}
+
+.quiz-question {
+  background: #ffffff;
+  border: 2px solid gold;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(142, 68, 173, 0.15);
+}
+
+.quiz-question h3 {
+  color: #8e44ad;
+  margin-bottom: 10px;
+}
+
+.quiz-question label {
+  display: block;
+  margin: 8px 0;
+  font-size: 1.05em;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+/* highlight colors */
+.correct {
+  background: #d4edda;
+  border: 1px solid #28a745;
+}
+
+.wrong {
+  background: #f8d7da;
+  border: 1px solid #dc3545;
+}
+
+.quiz-result {
+  max-width: 700px;
+  margin: 35px auto;
+  background: #ffffff;
+  border: 2px solid gold;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(142, 68, 173, 0.15);
+}
+
+.result-actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.btn-secondary {
+  background: #666;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+.btn-secondary:hover {
+  background: #444;
+}
+</style>
+
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Dashboard | Skill Yatra{% endblock %}
+
+{% block content %}
+<h1 class="gradient-text">🚀 Welcome, {{ username }}!</h1>
+<p>Start your journey to mastering skills 🌱</p>
+
+<!-- Search Bar -->
+<form method="get" action="{{ url_for('dashboard') }}" class="search-box">
+  <input type="text" name="q" placeholder="Search for a skill..." required>
+  <button type="submit">🔍 Search</button>
+  {% if request.args.get('q') %}
+    <a href="{{ url_for('dashboard') }}" class="btn-clear">❌ Clear</a>
+  {% endif %}
+</form>
+
+<!-- Skill Grid -->
+<div class="skills-grid">
+  {% for skill_name, skill in skills.items() %}
+  <div class="skill-card">
+    <h3>{{ skill_name }}</h3>
+    <a href="{{ url_for('skill_view', skill_name=skill_name) }}" class="btn-primary">Start Learning</a>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

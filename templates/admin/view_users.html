@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% block title %}All Users{% endblock %}
+
+{% block content %}
+<h1 class="gradient-text">👥 Registered Users</h1>
+
+<table class="user-table">
+  <tr>
+    <th>ID</th>
+    <th>Username</th>
+    <th>Role</th>
+    <th>Current Skill</th>
+    <th>Current Level</th>
+    <th>Courses Completed ✅</th>
+  </tr>
+
+  {% for u in users %}
+  {% set pdata = progress.get(u[0]) %}
+  {% set completed_list = completed.get(u[0]) %}
+  <tr>
+    <td>{{ u[0] }}</td>
+    <td>{{ u[1] }}</td>
+    <td>{{ u[2] }}</td>
+
+    <!-- Latest skill -->
+    <td>{{ pdata[0] if pdata else '—' }}</td>
+
+    <!-- Latest level -->
+    <td>{{ pdata[1]|capitalize if pdata else '—' }}</td>
+
+    <!-- Completed Courses with tick marks -->
+    <td>
+      {% if completed_list %}
+        {% for skill in completed_list %}
+          ✅ {{ skill }} <br>
+        {% endfor %}
+      {% else %}
+        — 
+      {% endif %}
+    </td>
+
+  </tr>
+  {% endfor %}
+</table>
+
+<style>
+.user-table {
+  width: 90%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(142, 68, 173, 0.2);
+}
+
+.user-table th {
+  background: linear-gradient(90deg, #8e44ad, gold);
+  color: #fff;
+  padding: 12px;
+  font-size: 1.1em;
+  text-align: center;
+}
+
+.user-table td {
+  padding: 12px;
+  text-align: center;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.user-table tr:hover {
+  background: #f9f1ff;
+  transform: scale(1.01);
+}
+</style>
+
+{% endblock %}

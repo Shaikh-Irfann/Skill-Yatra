@@ -1,0 +1,91 @@
+{
+  "Python": {
+    "Beginner": [
+      "https://roadmap.sh/python",
+      "https://www.youtube.com/watch?v=_uQrJ0TkZlc",
+      "https://docs.python.org/3/tutorial/"
+    ],
+    "Intermediate": [
+      "https://realpython.com/intermediate-python-project-ideas/",
+      "https://www.youtube.com/watch?v=rfscVS0vtbw",
+      "https://realpython.com/"
+    ],
+    "Advanced": [
+      "https://docs.python.org/3/library/",
+      "https://www.youtube.com/watch?v=kqtD5dpn9C8",
+      "https://www.geeksforgeeks.org/python-programming-language/"
+    ]
+  },
+
+  "Java": {
+    "Beginner": [
+      "https://roadmap.sh/java",
+      "https://www.youtube.com/watch?v=UmnCZ7-9yDY",
+      "https://www.javatpoint.com/java-tutorial"
+    ],
+    "Intermediate": [
+      "https://www.javatpoint.com/java-oops-concepts",
+      "https://www.youtube.com/watch?v=grEKMHGYyns",
+      "https://docs.oracle.com/javase/tutorial/"
+    ],
+    "Advanced": [
+      "https://docs.oracle.com/en/java/",
+      "https://www.youtube.com/watch?v=eIrMbAQSU34",
+      "https://www.geeksforgeeks.org/java/"
+    ]
+  },
+
+  "C++": {
+    "Beginner": [
+      "https://roadmap.sh/cpp",
+      "https://www.youtube.com/watch?v=ZzaPdXTrSb8",
+      "https://www.learncpp.com/"
+    ],
+    "Intermediate": [
+      "https://www.learncpp.com/",
+      "https://www.youtube.com/watch?v=vLnPwxZdW4Y",
+      "https://www.geeksforgeeks.org/c-plus-plus/"
+    ],
+    "Advanced": [
+      "https://en.cppreference.com/w/",
+      "https://www.youtube.com/watch?v=8jLOx1hD3_o",
+      "https://cplusplus.com/doc/tutorial/"
+    ]
+  },
+
+  "Photoshop": {
+    "Beginner": [
+      "https://roadmap.sh/photoshop",
+      "https://www.youtube.com/watch?v=OjRqZiAgoHo",
+      "https://helpx.adobe.com/pdf/photoshop_reference.pdf"
+    ],
+    "Intermediate": [
+      "https://helpx.adobe.com/photoshop/tutorials.html",
+      "https://www.youtube.com/watch?v=IyR_uYsRdPs",
+      "https://www.tutorialspoint.com/adobe_photoshop/index.htm"
+    ],
+    "Advanced": [
+      "https://helpx.adobe.com/photoshop/user-guide.html",
+      "https://youtu.be/ObKsCs5mYGQ?si=T255UVnLw20fXOJq",
+      "https://design.tutsplus.com/"
+    ]
+  },
+
+  "Video Editing": {
+    "Beginner": [
+      "https://roadmap.sh/video-editing",
+      "https://www.youtube.com/watch?v=Hls3Tp7JS8E",
+      "https://www.videomaker.com/learn/editorial/the-basics-of-video-editing/"
+    ],
+    "Intermediate": [
+      "https://filmora.wondershare.com/video-editor/",
+      "https://youtu.be/0y6ImaOzRiM?si=DnGTbAM-sVBUvWZR",
+      "https://www.adobe.com/creativecloud/video/discover/video-editing-tips.html"
+    ],
+    "Advanced": [
+      "https://www.adobe.com/products/premiere.html",
+      "https://www.youtube.com/watch?v=tWBR8K_9uP4",
+      "https://motionarray.com/learn/video-editing/"
+    ]
+  }
+}

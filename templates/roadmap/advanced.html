@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block title %}{{ level|capitalize }} | {{ skill }}{% endblock %}
+{% block content %}
+<h2 class="gradient-text">{{ skill }} - {{ level|capitalize }} Level</h2>
+
+<!-- Description -->
+<p>{{ skill_info.description }}</p>
+
+<!-- Topics Section -->
+<h3>📘 Topics to Learn:</h3>
+<ul class="topic-list">
+  {% for topic in skill_info.topics %}
+  <li>{{ topic }}</li>
+  {% endfor %}
+</ul>
+
+<!-- Resources Section -->
+{% if resources %}
+<h3>🔗 Learning Resources:</h3>
+<ul class="resource-list">
+  {% for link in resources %}
+  <li><a href="{{ link }}" target="_blank">{{ link }}</a></li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>No external resources found for this level.</p>
+{% endif %}
+
+<!-- Quiz Section -->
+<div class="quiz-section">
+  <a href="{{ url_for('quiz', skill=skill, level=level) }}" class="btn-primary">
+    🎯 Take {{ level|capitalize }} Quiz
+  </a>
+</div>
+
+<style>
+.topic-list, .resource-list {
+  margin: 20px auto;
+  text-align: left;
+  list-style: none;
+  padding: 0;
+  max-width: 700px;
+}
+
+.topic-list li, .resource-list li {
+  background: linear-gradient(90deg, #fff, #f8f5ff);
+  border-left: 4px solid gold;
+  padding: 10px 15px;
+  margin: 8px 0;
+  border-radius: 10px;
+  font-size: 1.05em;
+  box-shadow: 0 2px 6px rgba(142, 68, 173, 0.1);
+}
+
+.resource-list a {
+  text-decoration: none;
+  color: #8e44ad;
+  transition: color 0.3s ease;
+}
+
+.resource-list a:hover {
+  color: gold;
+  font-weight: 600;
+}
+
+.quiz-section {
+  margin-top: 40px;
+  text-align: center;
+}
+</style>
+{% endblock %}

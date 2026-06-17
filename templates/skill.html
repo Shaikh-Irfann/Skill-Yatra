@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}{{ skill_name }} | Skill Yatra{% endblock %}
+
+{% block content %}
+<h1 class="gradient-text">🎓 {{ skill_name }} Skill Pathway</h1>
+<p>Welcome to your learning journey! Choose your pace and progress through beginner to advanced levels. 🚀</p>
+
+<div class="skill-info">
+  <div class="skill-description">
+    <h3>🛤️ Learning Path</h3>
+    <p>
+      Start with the basics of {{ skill_name }}, strengthen your core concepts,
+      and gradually move toward advanced topics. Each stage has curated tutorials,
+      resources, and a quiz to test your understanding.
+    </p>
+  </div>
+
+  <div class="skill-levels">
+    <div class="level-box beginner">
+      <h4>🌱 Beginner</h4>
+      <p>Learn fundamentals and syntax.</p>
+    </div>
+    <div class="level-box intermediate">
+      <h4>🚀 Intermediate</h4>
+      <p>Build logic and hands-on skills.</p>
+    </div>
+    <div class="level-box advanced">
+      <h4>🏆 Advanced</h4>
+      <p>Master the skill with real-world projects.</p>
+    </div>
+  </div>
+
+  <a href="{{ url_for('roadmap', skill=skill_name, level='beginner') }}" class="btn-primary start-btn">
+    🎯 Start Learning
+  </a>
+</div>
+
+<a href="{{ url_for('dashboard') }}" class="btn-secondary">⬅ Back to Dashboard</a>
+{% endblock %}

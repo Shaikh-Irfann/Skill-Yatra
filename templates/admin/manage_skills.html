@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Manage Skills | Skill Yatra{% endblock %}
+
+{% block content %}
+<h2>🛠 Manage Skills</h2>
+
+<p>Here you can view all available skills from <code>skills.json</code>.</p>
+
+<div class="skills-list">
+  {% for skill, data in skills.items() %}
+  <div class="card">
+    <h3>{{ skill }}</h3>
+    <p>{{ data|length }} levels available</p>
+  </div>
+  {% endfor %}
+</div>
+
+<a href="{{ url_for('admin_dashboard') }}" class="btn-secondary">⬅ Back</a>
+{% endblock %}

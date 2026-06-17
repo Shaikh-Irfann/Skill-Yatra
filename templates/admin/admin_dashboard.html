@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Admin Dashboard | Skill Yatra{% endblock %}
+
+{% block content %}
+<h1 class="gradient-text">👨‍💼 Admin Dashboard</h1>
+<p>Welcome, Admin! Manage Skill Yatra with ease.</p>
+
+<div class="admin-grid">
+  <a href="{{ url_for('view_users') }}" class="admin-card">
+    👥 View Users
+  </a>
+  <a href="{{ url_for('manage_skills') }}" class="admin-card">
+    🧠 Manage Skills
+  </a>
+  <a href="{{ url_for('logout') }}" class="admin-card logout">
+    🚪 Logout
+  </a>
+</div>
+{% endblock %}

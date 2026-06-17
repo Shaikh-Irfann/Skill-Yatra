@@ -1,0 +1,421 @@
+{
+  "Python": {
+    "beginner": [
+      {
+        "question": "Which symbol is used to comment a line in Python?",
+        "options": ["//", "#", "/* */", "<!-- -->"],
+        "answer": "#"
+      },
+      {
+        "question": "What is the correct file extension for Python files?",
+        "options": [".pt", ".pyt", ".py", ".p"],
+        "answer": ".py"
+      },
+      {
+        "question": "Which function is used to display output in Python?",
+        "options": ["output()", "show()", "display()", "print()"],
+        "answer": "print()"
+      },
+      {
+        "question": "Which of the following is a valid Python data type?",
+        "options": ["integer", "real", "text", "number"],
+        "answer": "integer"
+      },
+      {
+        "question": "What keyword is used to define a function in Python?",
+        "options": ["func", "def", "lambda", "function"],
+        "answer": "def"
+      }
+    ],
+    "intermediate": [
+      {
+        "question": "Which of the following creates a list in Python?",
+        "options": ["{}", "[]", "()", "<>"],
+        "answer": "[]"
+      },
+      {
+        "question": "What does the len() function do?",
+        "options": ["Calculates the sum", "Counts elements", "Returns length", "Lists indexes"],
+        "answer": "Returns length"
+      },
+      {
+        "question": "Which keyword is used for exception handling?",
+        "options": ["if", "except", "handle", "error"],
+        "answer": "except"
+      },
+      {
+        "question": "How do you open a file in read mode?",
+        "options": ["open(file, 'r')", "open(file, 'w')", "open(file, 'a')", "read(file)"],
+        "answer": "open(file, 'r')"
+      },
+      {
+        "question": "Which library is used for numerical computations?",
+        "options": ["os", "math", "numpy", "sys"],
+        "answer": "numpy"
+      }
+    ],
+    "advanced": [
+      {
+        "question": "Which keyword is used for creating a generator?",
+        "options": ["generate", "yield", "return", "def"],
+        "answer": "yield"
+      },
+      {
+        "question": "Which module is used for working with JSON data?",
+        "options": ["pickle", "json", "csv", "io"],
+        "answer": "json"
+      },
+      {
+        "question": "Which is not a Python web framework?",
+        "options": ["Flask", "Django", "React", "FastAPI"],
+        "answer": "React"
+      },
+      {
+        "question": "What is the output of type([])?",
+        "options": ["list", "<class 'list'>", "[]", "type list"],
+        "answer": "<class 'list'>"
+      },
+      {
+        "question": "What’s the time complexity of searching an element in a balanced BST?",
+        "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+        "answer": "O(log n)"
+      }
+    ]
+  },
+
+  "Java": {
+    "beginner": [
+      {
+        "question": "What is the extension of Java files?",
+        "options": [".jav", ".js", ".java", ".class"],
+        "answer": ".java"
+      },
+      {
+        "question": "Which method is the entry point in every Java program?",
+        "options": ["start()", "main()", "init()", "run()"],
+        "answer": "main()"
+      },
+      {
+        "question": "Which keyword is used to define a class?",
+        "options": ["define", "struct", "class", "object"],
+        "answer": "class"
+      },
+      {
+        "question": "Which of these is not a Java data type?",
+        "options": ["int", "float", "boolean", "real"],
+        "answer": "real"
+      },
+      {
+        "question": "Java code is compiled into what form?",
+        "options": ["Machine code", "Bytecode", "Source code", "Assembly code"],
+        "answer": "Bytecode"
+      }
+    ],
+    "intermediate": [
+      {
+        "question": "Which OOP principle allows different classes to have methods with the same name?",
+        "options": ["Encapsulation", "Abstraction", "Polymorphism", "Inheritance"],
+        "answer": "Polymorphism"
+      },
+      {
+        "question": "Which of these is not an access modifier?",
+        "options": ["public", "private", "protected", "shared"],
+        "answer": "shared"
+      },
+      {
+        "question": "Which keyword is used to inherit a class?",
+        "options": ["extends", "inherits", "super", "implements"],
+        "answer": "extends"
+      },
+      {
+        "question": "Which package is imported by default in Java?",
+        "options": ["java.lang", "java.util", "java.io", "java.sql"],
+        "answer": "java.lang"
+      },
+      {
+        "question": "What does JVM stand for?",
+        "options": ["Java Variable Machine", "Java Virtual Machine", "Java Visual Module", "None"],
+        "answer": "Java Virtual Machine"
+      }
+    ],
+    "advanced": [
+      {
+        "question": "Which keyword is used to create an interface?",
+        "options": ["interface", "implements", "extends", "module"],
+        "answer": "interface"
+      },
+      {
+        "question": "Which collection class allows duplicates?",
+        "options": ["Set", "Map", "List", "TreeSet"],
+        "answer": "List"
+      },
+      {
+        "question": "What is used for garbage collection in Java?",
+        "options": ["Destructor", "Deallocator", "finalize()", "Collector"],
+        "answer": "finalize()"
+      },
+      {
+        "question": "Which Java feature supports multithreading?",
+        "options": ["Thread class", "Runnable interface", "ExecutorService", "All of the above"],
+        "answer": "All of the above"
+      },
+      {
+        "question": "Which framework is used for dependency injection?",
+        "options": ["Spring", "Hibernate", "Swing", "AWT"],
+        "answer": "Spring"
+      }
+    ]
+  },
+
+  "C++": {
+    "beginner": [
+      {
+        "question": "Who developed C++?",
+        "options": ["Dennis Ritchie", "Bjarne Stroustrup", "James Gosling", "Guido van Rossum"],
+        "answer": "Bjarne Stroustrup"
+      },
+      {
+        "question": "Which symbol is used for single-line comments in C++?",
+        "options": ["#", "//", "/*", "--"],
+        "answer": "//"
+      },
+      {
+        "question": "What is the correct extension of C++ files?",
+        "options": [".c", ".cp", ".cpp", ".ccp"],
+        "answer": ".cpp"
+      },
+      {
+        "question": "Which of these is not a valid data type in C++?",
+        "options": ["int", "float", "real", "char"],
+        "answer": "real"
+      },
+      {
+        "question": "Which operator is used to access members of a class?",
+        "options": [".", "->", "::", ":"],
+        "answer": "."
+      }
+    ],
+    "intermediate": [
+      {
+        "question": "Which keyword is used to create an object?",
+        "options": ["new", "create", "object", "malloc"],
+        "answer": "new"
+      },
+      {
+        "question": "Which function is automatically called when an object is created?",
+        "options": ["main()", "constructor", "init()", "allocate()"],
+        "answer": "constructor"
+      },
+      {
+        "question": "Which concept allows function names to be reused?",
+        "options": ["Overriding", "Overloading", "Inheritance", "Encapsulation"],
+        "answer": "Overloading"
+      },
+      {
+        "question": "What does STL stand for?",
+        "options": ["Standard Type Library", "System Template Library", "Standard Template Library", "Static Type Library"],
+        "answer": "Standard Template Library"
+      },
+      {
+        "question": "Which access modifier makes data private to a class?",
+        "options": ["protected", "public", "private", "internal"],
+        "answer": "private"
+      }
+    ],
+    "advanced": [
+      {
+        "question": "What is used to handle exceptions in C++?",
+        "options": ["if", "throw/catch", "error()", "raise()"],
+        "answer": "throw/catch"
+      },
+      {
+        "question": "Which of the following supports runtime polymorphism?",
+        "options": ["Function Overloading", "Virtual Functions", "Encapsulation", "Operator Overloading"],
+        "answer": "Virtual Functions"
+      },
+      {
+        "question": "What is a template in C++?",
+        "options": ["Blueprint for functions/classes", "Macro", "Constant", "Header file"],
+        "answer": "Blueprint for functions/classes"
+      },
+      {
+        "question": "Which of these is a smart pointer in C++?",
+        "options": ["shared_ptr", "weak_ptr", "unique_ptr", "All of these"],
+        "answer": "All of these"
+      },
+      {
+        "question": "Which header defines the std namespace?",
+        "options": ["<namespace>", "<std.h>", "<iostream>", "<stdlib.h>"],
+        "answer": "<iostream>"
+      }
+    ]
+  },
+
+  "Photoshop": {
+    "beginner": [
+      {
+        "question": "Which file extension is native to Photoshop?",
+        "options": [".psd", ".jpg", ".png", ".gif"],
+        "answer": ".psd"
+      },
+      {
+        "question": "What tool is used to move layers?",
+        "options": ["Brush Tool", "Move Tool", "Eraser Tool", "Crop Tool"],
+        "answer": "Move Tool"
+      },
+      {
+        "question": "Which key is used to create a new layer?",
+        "options": ["Ctrl + N", "Ctrl + Shift + N", "Alt + N", "Ctrl + L"],
+        "answer": "Ctrl + Shift + N"
+      },
+      {
+        "question": "Which option adjusts brightness and contrast?",
+        "options": ["Image > Adjustments", "Edit > Transform", "Layer > Mask", "File > Export"],
+        "answer": "Image > Adjustments"
+      },
+      {
+        "question": "Which format keeps layers intact?",
+        "options": [".jpg", ".png", ".gif", ".psd"],
+        "answer": ".psd"
+      }
+    ],
+    "intermediate": [
+      {
+        "question": "What does the Magic Wand Tool do?",
+        "options": ["Cuts an area", "Selects similar colors", "Draws freehand", "Erases pixels"],
+        "answer": "Selects similar colors"
+      },
+      {
+        "question": "Which shortcut merges layers?",
+        "options": ["Ctrl + E", "Ctrl + M", "Ctrl + L", "Ctrl + Alt + E"],
+        "answer": "Ctrl + E"
+      },
+      {
+        "question": "Which tool helps to fix skin imperfections?",
+        "options": ["Healing Brush", "Lasso Tool", "Clone Stamp", "Pen Tool"],
+        "answer": "Healing Brush"
+      },
+      {
+        "question": "What does ‘Feather’ do in Photoshop?",
+        "options": ["Softens edges", "Sharpens edges", "Adds border", "Darkens corners"],
+        "answer": "Softens edges"
+      },
+      {
+        "question": "What’s the use of Layer Mask?",
+        "options": ["Hides parts of a layer", "Deletes layer", "Duplicates layer", "Changes color"],
+        "answer": "Hides parts of a layer"
+      }
+    ],
+    "advanced": [
+      {
+        "question": "Which color mode is used for printing?",
+        "options": ["RGB", "CMYK", "LAB", "Grayscale"],
+        "answer": "CMYK"
+      },
+      {
+        "question": "Which filter is used for sharpening images?",
+        "options": ["Gaussian Blur", "Unsharp Mask", "Motion Blur", "Noise"],
+        "answer": "Unsharp Mask"
+      },
+      {
+        "question": "What’s the purpose of Smart Objects?",
+        "options": ["Keeps edit history", "Prevents loss of quality", "Creates animation", "Adds effects"],
+        "answer": "Prevents loss of quality"
+      },
+      {
+        "question": "Which menu option adjusts curves?",
+        "options": ["Image > Adjustments > Curves", "Edit > Curves", "Filter > Adjustments", "Layer > New Curve"],
+        "answer": "Image > Adjustments > Curves"
+      },
+      {
+        "question": "Which file type is best for web optimization?",
+        "options": [".jpg", ".png", ".gif", "All of these"],
+        "answer": "All of these"
+      }
+    ]
+  },
+
+  "Video Editing": {
+    "beginner": [
+      {
+        "question": "What is the basic purpose of video editing?",
+        "options": ["Record video", "Cut and arrange clips", "Compress files", "Add metadata"],
+        "answer": "Cut and arrange clips"
+      },
+      {
+        "question": "Which format is commonly used for exporting videos?",
+        "options": [".mp4", ".docx", ".ppt", ".jpg"],
+        "answer": ".mp4"
+      },
+      {
+        "question": "Which tool trims unwanted parts of a clip?",
+        "options": ["Razor Tool", "Crop Tool", "Pen Tool", "Move Tool"],
+        "answer": "Razor Tool"
+      },
+      {
+        "question": "What does FPS stand for?",
+        "options": ["Frames per second", "Files per source", "Footage per scene", "Frames per sound"],
+        "answer": "Frames per second"
+      },
+      {
+        "question": "Which software is known for video editing?",
+        "options": ["Premiere Pro", "MS Word", "Excel", "Notepad"],
+        "answer": "Premiere Pro"
+      }
+    ],
+    "intermediate": [
+      {
+        "question": "What is color grading used for?",
+        "options": ["Correcting spelling", "Adjusting colors", "Adding transitions", "Cutting scenes"],
+        "answer": "Adjusting colors"
+      },
+      {
+        "question": "What’s the timeline panel used for?",
+        "options": ["Adjust audio", "Arrange clips", "Color balance", "File management"],
+        "answer": "Arrange clips"
+      },
+      {
+        "question": "Which shortcut is used to cut a clip in Premiere Pro?",
+        "options": ["C", "V", "X", "Z"],
+        "answer": "C"
+      },
+      {
+        "question": "What’s the use of transitions?",
+        "options": ["Change scenes smoothly", "Add captions", "Mute audio", "Split video"],
+        "answer": "Change scenes smoothly"
+      },
+      {
+        "question": "Which effect stabilizes shaky footage?",
+        "options": ["Warp Stabilizer", "Lens Blur", "Drop Shadow", "Auto Contrast"],
+        "answer": "Warp Stabilizer"
+      }
+    ],
+    "advanced": [
+      {
+        "question": "What is keyframing used for?",
+        "options": ["Color correction", "Animating motion", "Cropping", "Trimming"],
+        "answer": "Animating motion"
+      },
+      {
+        "question": "Which file format supports alpha transparency?",
+        "options": [".mp4", ".mov", ".avi", ".mkv"],
+        "answer": ".mov"
+      },
+      {
+        "question": "What’s a LUT in video editing?",
+        "options": ["Look-Up Table for color", "Light Uniform Tool", "Layer Update Transition", "Linked Utility Tracker"],
+        "answer": "Look-Up Table for color"
+      },
+      {
+        "question": "Which editing concept ensures smooth storytelling?",
+        "options": ["Continuity Editing", "Non-linear Editing", "Linear Editing", "Jump Cutting"],
+        "answer": "Continuity Editing"
+      },
+      {
+        "question": "What is the purpose of proxies?",
+        "options": ["Improve playback speed", "Increase resolution", "Add effects", "Color correction"],
+        "answer": "Improve playback speed"
+      }
+    ]
+  }
+}

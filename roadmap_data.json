@@ -1,0 +1,72 @@
+{
+  "Python": {
+    "beginner": {
+      "topics": ["Variables & Data Types", "Loops & Conditions", "Functions", "Basic File Handling", "Simple Programs"],
+      "description": "Learn Python fundamentals, syntax, and writing your first programs."
+    },
+    "intermediate": {
+      "topics": ["OOP Concepts", "Modules & Packages", "Error Handling", "Intermediate Projects"],
+      "description": "Apply your skills to build small applications and understand object-oriented design."
+    },
+    "advanced": {
+      "topics": ["Decorators & Generators", "Data Science Tools", "Web Development", "Advanced Projects"],
+      "description": "Work on real-world projects and explore advanced Python features."
+    }
+  },
+  "Java": {
+    "beginner": {
+      "topics": ["Variables & Data Types", "If-Else Statements", "Loops", "Functions", "Basic Syntax"],
+      "description": "Start learning Java basics, syntax, and core programming concepts."
+    },
+    "intermediate": {
+      "topics": ["OOP (Classes & Objects)", "Collections Framework", "Exception Handling", "File I/O"],
+      "description": "Develop intermediate-level Java skills through practical coding and examples."
+    },
+    "advanced": {
+      "topics": ["Threads", "JDBC", "Spring Basics", "Real-world Projects"],
+      "description": "Learn to develop scalable and production-ready applications in Java."
+    }
+  },
+  "C++": {
+    "beginner": {
+      "topics": ["Syntax & Data Types", "Input/Output", "Loops", "Arrays", "Functions"],
+      "description": "Understand C++ syntax and write basic programs."
+    },
+    "intermediate": {
+      "topics": ["Classes & Objects", "Pointers", "File Handling", "Templates"],
+      "description": "Dive deeper into memory management and object-oriented programming."
+    },
+    "advanced": {
+      "topics": ["STL", "Multithreading", "Data Structures", "Optimization Projects"],
+      "description": "Master C++ for competitive programming and system-level applications."
+    }
+  },
+  "Photoshop": {
+    "beginner": {
+      "topics": ["Basic Tools", "Layers", "Color Correction", "Cropping & Resizing", "Simple Editing"],
+      "description": "Start your creative journey with Photoshop basics and essential tools."
+    },
+    "intermediate": {
+      "topics": ["Masking", "Blending Modes", "Text Effects", "Photo Retouching"],
+      "description": "Create visually engaging designs using intermediate Photoshop techniques."
+    },
+    "advanced": {
+      "topics": ["Advanced Compositing", "3D Effects", "Automation", "Portfolio Design"],
+      "description": "Master advanced Photoshop workflows to create professional-level designs."
+    }
+  },
+  "Video Editing": {
+    "beginner": {
+      "topics": ["Cutting & Trimming", "Adding Music", "Basic Transitions", "Text Overlays"],
+      "description": "Get started with the fundamentals of editing and storytelling."
+    },
+    "intermediate": {
+      "topics": ["Color Grading", "Sound Design", "Motion Effects", "Intermediate Projects"],
+      "description": "Enhance your video editing skills with smooth transitions and visual effects."
+    },
+    "advanced": {
+      "topics": ["Cinematic Editing", "Visual Effects (VFX)", "Professional Sound Mixing", "Export Optimization"],
+      "description": "Work on advanced cinematic projects and deliver professional-level edits."
+    }
+  }
+}
